@@ -28,6 +28,8 @@
 Represents a Question and its answers in a topic.
 
 
+## Images
+Represents images for a question and/or its answers.
 
 
 
