@@ -22,6 +22,7 @@
 ## Templates
 * Used to show how a topic will be presented in the UI.
 * Helps angular to identify the view.
+* Templates are defined at a topic level.
 
 ## Questions
 Represents a Question and its answers in a topic.
